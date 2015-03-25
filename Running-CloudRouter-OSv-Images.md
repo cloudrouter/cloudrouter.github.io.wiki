@@ -39,6 +39,7 @@ To stop OpenDaylight:
 
 '''$ sudo systemctl stop opendaylight''' 
 
-== Uninstalling OpenDaylight == 
+Uninstalling OpenDaylight
+-------------------------
 
 '''$ sudo yum remove -y opendaylight-helium'''**
