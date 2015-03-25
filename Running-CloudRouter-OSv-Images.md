@@ -12,7 +12,9 @@ The OpenDaylight project provides zip and tar distributions of each release. Clo
 Running OpenDaylight
 --------------------
 
-Before running OpenDaylight for the first time, you need to create karaf credentials. The upstream distributions of OpenDaylight includes default credentials (karaf/karaf), which have been removed from CloudRouter for security reasons. To create karaf credentials, edit */opt/opendaylight/opendaylight-helium/etc/users.properties*. You will see a commented out user:
+Before running OpenDaylight for the first time, you need to create karaf credentials. The upstream distributions of OpenDaylight includes default credentials (karaf/karaf), which have been removed from CloudRouter for security reasons. 
+
+To create karaf credentials, edit */opt/opendaylight/opendaylight-helium/etc/users.properties*. You will see a commented out user:
 
 \# karaf = karaf,\_g\_:admingroup
 
@@ -30,4 +32,13 @@ To check the status of OpenDaylight:
 
 To connect to the karaf console via SSH:
 
-**$ ssh -p 8101 -o StrictHostKeyChecking=no <USER\>@localhost''' Where <USER\> matches the karaf credentials you created. You will then be prompted to enter the karaf password you set. To stop OpenDaylight: '''$ sudo systemctl stop opendaylight''' == Uninstalling OpenDaylight == '''$ sudo yum remove -y opendaylight-helium'''**
+**$ ssh -p 8101 -o StrictHostKeyChecking=no <USER\>@localhost''' 
+Where <USER\> matches the karaf credentials you created. You will then be prompted to enter the karaf password you set. 
+
+To stop OpenDaylight: 
+
+'''$ sudo systemctl stop opendaylight''' 
+
+== Uninstalling OpenDaylight == 
+
+'''$ sudo yum remove -y opendaylight-helium'''**
