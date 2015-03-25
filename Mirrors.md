@@ -1,7 +1,7 @@
 
 '''Public Active Mirrors'''
 
-{|
+{| class="wikitable"
  !+Country
  !Site
  !Host
