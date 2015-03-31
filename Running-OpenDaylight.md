@@ -19,10 +19,10 @@ Replace this with your own credentials, e.g.:
 user = password,_g_:admingroup
 
 To start OpenDaylight:
-`$ sudo systemctl start opendaylight`
+`$ sudo systemctl start opendaylight-helium`
 
 To check the status of OpenDaylight:
-`$ sudo systemctl status opendaylight`
+`$ sudo systemctl status opendaylight-helium`
 
 To connect to the karaf console via SSH:
 `$ ssh -p 8101 -o StrictHostKeyChecking=no <USER>@localhost`
@@ -30,7 +30,7 @@ Where <USER> matches the karaf credentials you created. You will then be prompte
 
 To stop OpenDaylight:
 `
-$ sudo systemctl stop opendaylight
+$ sudo systemctl stop opendaylight-helium
 `
 ## Uninstalling OpenDaylight
 `
