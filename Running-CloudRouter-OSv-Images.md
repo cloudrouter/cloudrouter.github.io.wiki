@@ -37,7 +37,7 @@ Where <USER\> matches the karaf credentials you created. You will then be prompt
 
 To stop OpenDaylight: 
 
-**$ sudo systemctl stop opendaylight**
+**$ sudo systemctl stop opendaylight-helium**
 
 Uninstalling OpenDaylight
 -------------------------
