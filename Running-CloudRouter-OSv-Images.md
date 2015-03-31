@@ -24,11 +24,11 @@ user = password,\_g\_:admingroup
 
 To start OpenDaylight:
 
-**$ sudo systemctl start opendaylight**
+**$ sudo systemctl start opendaylight-helium**
 
 To check the status of OpenDaylight:
 
-**$ sudo systemctl status opendaylight**
+**$ sudo systemctl status opendaylight-helium**
 
 To connect to the karaf console via SSH:
 
